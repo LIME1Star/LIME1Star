@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Muhammed Ali, offensive security. Terminal showing: whoami, focus, rule.">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+@keyframes t1{0%{width:0}8%{width:330px}100%{width:330px}}
+@keyframes t2{0%,14%{width:0}24%{width:430px}100%{width:430px}}
+@keyframes t3{0%,30%{width:0}46%{width:520px}100%{width:520px}}
+@keyframes b{0%,49%{opacity:1}50%,100%{opacity:0}}
+.l1{animation:t1 9s steps(30) infinite}
+.l2{animation:t2 9s steps(40) infinite}
+.l3{animation:t3 9s steps(50) infinite}
+.cur{animation:b 1s infinite}
+</style>
+<defs>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1a1d1b" stroke-width="1"/></pattern>
+<clipPath id="c1"><rect class="l1" x="690" y="150" width="330" height="26"/></clipPath>
+<clipPath id="c2"><rect class="l2" x="690" y="214" width="430" height="26"/></clipPath>
+<clipPath id="c3"><rect class="l3" x="690" y="270" width="520" height="26"/></clipPath>
+</defs>
+<rect width="1200" height="420" fill="#0b0d0c"/>
+<rect width="1200" height="420" fill="url(#g)"/>
+<rect x="0" y="0" width="6" height="420" fill="#b5ff1f"/>
+<text x="64" y="112" class="m" font-size="15" fill="#b5ff1f" letter-spacing="3">OFFENSIVE SECURITY</text>
+<text x="64" y="188" class="s" font-size="68" font-weight="700" fill="#f1f3ef">Muhammed Ali</text>
+<text x="64" y="236" class="s" font-size="24" fill="#a7aea8">Penetration tester. I build the tools I wish I had.</text>
+<text x="64" y="290" class="m" font-size="15" fill="#6f776f">web apps  /  APIs  /  active directory  /  security tooling</text>
+<rect x="64" y="318" width="64" height="3" fill="#b5ff1f"/>
+<text x="64" y="352" class="m" font-size="14" fill="#6f776f">Egypt  /  open to remote  /  Arabic, English</text>
+<rect x="650" y="96" width="500" height="228" rx="8" fill="#101311" stroke="#262b27"/>
+<circle cx="674" cy="118" r="5" fill="#3a403b"/><circle cx="692" cy="118" r="5" fill="#3a403b"/><circle cx="710" cy="118" r="5" fill="#b5ff1f"/>
+<g class="m" font-size="16">
+<text x="674" y="168" fill="#b5ff1f">$</text>
+<g clip-path="url(#c1)"><text x="694" y="168" fill="#e6e9e4">whoami</text></g>
+<text x="694" y="192" fill="#8d958d" opacity="0.9">muhammed-ali  (pentester)</text>
+<text x="674" y="232" fill="#b5ff1f">$</text>
+<g clip-path="url(#c2)"><text x="694" y="232" fill="#e6e9e4">cat rule.txt</text></g>
+<text x="694" y="256" fill="#8d958d">a finding is a lead, not a vuln,</text>
+<text x="694" y="278" fill="#8d958d">until you've validated it.</text>
+<rect class="cur" x="694" y="294" width="9" height="16" fill="#b5ff1f"/>
+</g>
+</svg>
