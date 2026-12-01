@@ -17,7 +17,7 @@ I care about where an application actually enforces its rules. A hidden button i
 
 I also taught cybersecurity at MCIT, about 140 students across seven cohorts, and I built and then reviewed the security of my own product (Archon), which taught me what the other side of a report feels like.
 
-Open to opportunities in offensive security, penetration testing and application security, not actively looking. Remote or Egypt-based.
+Actively looking for junior and mid-level penetration testing and application security roles. Remote or Egypt-based.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
