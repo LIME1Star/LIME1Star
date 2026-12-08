@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="section divider"><rect width="1200" height="24" fill="none"/><rect x="0" y="11" width="1200" height="1" fill="#2a2f2b"/><rect x="0" y="9" width="48" height="5" fill="#b5ff1f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="presentation" aria-hidden="true">
+<style>@keyframes sl{0%{transform:translateX(0)}100%{transform:translateX(1160px)}}@keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
+.d{animation:sl 9s ease-in-out infinite alternate}.c{animation:tw 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#c9a45c" stop-opacity="0"/><stop offset=".5" stop-color="#c9a45c" stop-opacity=".8"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient></defs>
+<rect x="20" y="17" width="1160" height="1" fill="url(#a)"/>
+<g class="c"><circle cx="600" cy="18" r="9" fill="none" stroke="#c9a45c" stroke-width="1"/><circle cx="600" cy="18" r="4" fill="#b5ff1f"/></g>
+<circle class="d" cx="20" cy="18" r="2.5" fill="#b5ff1f"/>
+</svg>
